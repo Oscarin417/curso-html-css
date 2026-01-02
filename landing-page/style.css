@@ -1,0 +1,64 @@
+body{
+    background-image: url('./images/ironman.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100vw;
+    height: 100vh;
+}
+.hero{
+    margin-bottom: 1.5rem;
+}
+.hero-text{
+    text-align: center;
+}
+.container{
+    align-content: center;
+    justify-content: center;
+}
+.caracter{
+    display: flex;
+}
+.row{
+    flex-direction: row;
+    width: 33.3vw;
+}
+.icon{
+    width: 54px;
+    height: 54px;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.dragon{
+    background-image: url('./images/dragon.svg');
+    background-color: orange;
+}
+.calavera{
+    background-image: url('./images/calavera.svg');
+    background-color: white;
+}
+.ave{
+    background-image: url('./images/ave.svg');
+    background-color: tomato;
+}
+.sub{
+    border-bottom: 2px solid black;
+}
+/* .enlaces{
+    display: flex;
+} */
+.list-enlaces{
+    display: flex;
+    list-style: none;
+}
+ul>li{
+    padding-right: 2px;
+}
+.facebook{
+    background-image: url('./images/facebook.svg');
+}
+.instagram{
+    background-image: url('./images/instagram.svg');
+}
+.twiter{
+    background-image: url('./images/twitter.svg');
+}

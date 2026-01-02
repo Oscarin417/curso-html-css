@@ -1,0 +1,14 @@
+.container{
+    width: 100vw;
+    height: 100vh;
+}
+.nav{
+    list-style: none;
+    display: flex;
+}
+.item{
+    border: 2px solid black;
+}
+a:hover{
+    color: green;
+}

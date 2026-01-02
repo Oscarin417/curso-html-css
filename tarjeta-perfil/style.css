@@ -1,0 +1,14 @@
+.container{
+    align-items: center;
+    justify-content: center;
+    border: 10px solid orange;
+    width: 20%;
+}
+.imagen{
+    width: 125px;
+    border-radius: 100%;
+}
+.btn{
+    background-color: blue;
+    color: white;
+}

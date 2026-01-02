@@ -1,0 +1,36 @@
+.container{
+    align-content: center;
+    justify-content: center;
+}
+.col{
+    display: flex;
+    flex-direction: column;
+    flex-basis: 100%;
+    flex: 1;
+}
+.row{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100vw;
+}
+/* Mobile: 1 column */
+@media (max-width: 767px) {
+    .col {
+        flex-basis: 100%;
+    }
+}
+
+/* Tablet: 2 columns */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .col {
+        flex-basis: 50%;
+    }
+}
+
+/* Desktop: 3 columns */
+@media (min-width: 1024px) {
+    .col {
+        flex-basis: 33.33%;
+    }
+}

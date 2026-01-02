@@ -1,0 +1,40 @@
+.container{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    justify-content: space-between;
+}
+.cuadro{
+    border: solid 2px black;
+    width: 33.3vw;
+    height: 33.3vh;
+}
+.uno{
+    background-color: blue;
+}
+.dos{
+    background-color: yellow;
+}
+.tres{
+    background-color: red;
+}
+.cuatro{
+    background-color: green;
+}
+.cinco{
+    background-color: orange;
+}
+.seis{
+    background-color: greenyellow;
+}
+.siete{
+    background-color: brown;
+}
+.ocho{
+    background-color: cyan;
+}
+.nueve{
+    background-color: chocolate;
+}
+.container:hover{
+    transform: scale(1.3, 0.4);
+}

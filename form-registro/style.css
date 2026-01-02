@@ -1,0 +1,22 @@
+.container{
+    align-content: center;
+    justify-content: center;
+}
+/* form{
+    display: flex;
+}
+.form{
+    flex-direction: row-reverse;
+} */
+form input:valid{
+    border: 2px solid green;
+}
+form input:invalid{
+    border: 2px solid red;
+}
+/* form input:required{
+    border: 2px solid yellow;
+} */
+.btn:hover{
+    background-color: blue;
+}

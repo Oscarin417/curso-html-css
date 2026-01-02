@@ -18,7 +18,39 @@ a:hover{
 a:visited{
     color: orange;
 }
+a:focus{
+    color: green;
+}
+a:active{
+    color: purple;
+}
 *{
     background-image: url('https://imgs.search.brave.com/Fb54C4w_WHktTBMXdxow5aThwRgdEWrSvc-qUh0RbnE/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9kYW1p/YW5kZWx1Y2EuY29t/LmFyL3dwLWNvbnRl/bnQvdXBsb2Fkcy9o/dG1sNWxvZ28uanBn');
+    background-repeat: no-repeat;
+    /* margin-top: 3%;
+    margin-bottom: 5%;
+    margin-left: 7%;
+    margin-right: 9%; */
+    padding: 0%;
+    margin: 0%;
 }
 /*este es un comentario en CSS*/
+
+.text{
+    font-size: 40px;
+    font-style: unset;
+    font-family: 'BBH Bartle';
+    
+}
+
+.texto{
+    line-height: 75%;
+}
+
+.btn{
+    /* border-radius: 20%; */
+    border-color: aqua;
+    border-bottom: 20px solid tomato;
+    border-top: 40px solid brown;
+    border-left: 20px solid blue;
+}
